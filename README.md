@@ -1,16 +1,29 @@
-# plant_disease_app
+# Plant Disease Detector - Flutter App
 
-A new Flutter project.
+Mobile app that detects plant diseases from leaf photos instantly using AI.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Pick image from gallery or camera
+- Sends image to Flask API
+- Displays disease name and confidence score
+- 38 plant diseases supported
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter, Dart
+- HTTP, Image Picker
+- Connects to: [Flask Backend](https://github.com/afroj7973/plant-disease-detector)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+
+1. Clone this repo
+2. Run `flutter pub get`
+3. Start the Flask backend
+4. Run `flutter run`
+
+## Status
+
+- [x] Flutter UI complete
+- [x] Connected to ML backend
+- [ ] Deployment (coming soon)
